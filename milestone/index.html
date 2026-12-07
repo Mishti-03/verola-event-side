@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velora - Event Planner</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="bg-[#f8f5ef] text-[#25221e]">
+
+    <!-- Navbar -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-5 py-2 flex flex-wrap items-center justify-between gap-4">
+
+            <a href="#" class="text-2xl font-bold tracking-widest">
+                <img src="images/logo2.png.png" class="w-[200px] h-[60px]" alt="logo">
+                <span class="block text-[9px] tracking-[4px] text-gray-500 text-center">EVENT PLANNERS</span>
+            </a>
+
+            <div class="flex flex-wrap items-center gap-4 md:gap-7 text-xs font-medium">
+                <a href="#" class="hover:text-yellow-700">Home</a>
+                <a href="#services" class="hover:text-yellow-700">services</a>
+                <a href="#about" class="hover:text-yellow-700">about</a>
+                <a href="#events" class="hover:text-yellow-700">Events</a>
+                <a href="#contact" class="hover:text-yellow-700">Contact</a>
+            </div>
+
+            <a href="#contact" class="bg-[#25221e] text-white px-5 py-3 text-xs hover:bg-yellow-800">
+                Plan Your Event →
+            </a>
+
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[550px] flex items-center bg-cover bg-center"
+        style="background-image: linear-gradient(90deg, rgba(0,0,0,.75), rgba(0,0,0,.1)), url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1800');">
+
+        <div class="max-w-7xl mx-auto px-6 py-24 w-full text-white">
+            <p class="text-xs tracking-[4px] mb-5 text-yellow-300">
+                EVENT PLANNING • DESIGN • UNFORGETTABLE EXPERIENCES
+            </p>
+
+            <h1 class="text-5xl md:text-7xl font-bold max-w-2xl leading-tight">
+                Extraordinary <br> Events
+            </h1>
+
+            <h2 class="text-3xl md:text-4xl italic text-yellow-200 mt-3">
+                For Every Occasion
+            </h2>
+
+            <p class="max-w-lg text-sm text-gray-200 mt-5 leading-7">
+                From intimate gatherings to grand celebrations, we create meaningful experiences that leave a lasting
+                impression.
+            </p>
+
+            <div class="flex flex-wrap gap-4 mt-8">
+                <a href="#contact" class="bg-[#d8b56d] text-black px-7 py-4 text-sm font-semibold hover:bg-white">
+                    Plan Your Event →
+                </a>
+            </div>
+
+            <div class="flex flex-wrap gap-8 mt-12 text-xs">
+                <span>✧ Creative Planning</span>
+                <span>✿ Stunning Designs</span>
+                <span>♧ Trusted Vendors</span>
+                <span>✦ Seamless Execution</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="max-w-7xl mx-auto px-6 py-20">
+
+        <p class="text-xs tracking-[3px] text-yellow-800">OUR SERVICES</p>
+        <div class="flex justify-between items-center flex-wrap gap-4 mb-9">
+            <h2 class="text-4xl font-bold">Event Planning Services</h2>
+            <a href="#contact" class="text-xs font-semibold">View All Services →</a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <div class="bg-white shadow-sm hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=600"
+                    class="w-full h-48 object-cover" alt="Corporate event">
+                <div class="p-5">
+                    <h3 class="text-xl font-bold">Corporate Events</h3>
+                    <p class="text-xs text-gray-500 mt-2 leading-6">Conferences, product launches and business
+                        gatherings.</p>
+                </div>
+            </div>
+
+            <div class="bg-white shadow-sm hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=600"
+                    class="w-full h-48 object-cover" alt="Private celebration">
+                <div class="p-5">
+                    <h3 class="text-xl font-bold">Private Celebrations</h3>
+                    <p class="text-xs text-gray-500 mt-2 leading-6">Birthdays, anniversaries and special occasions.</p>
+                </div>
+            </div>
+
+            <div class="bg-white shadow-sm hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600"
+                    class="w-full h-48 object-cover" alt="Wedding">
+                <div class="p-5">
+                    <h3 class="text-xl font-bold">Weddings & Engagements</h3>
+                    <p class="text-xs text-gray-500 mt-2 leading-6">Beautifully planned moments for your big day.</p>
+                </div>
+            </div>
+
+            <div class="bg-white shadow-sm hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600"
+                    class="w-full h-48 object-cover" alt="Social event">
+                <div class="p-5">
+                    <h3 class="text-xl font-bold">Social Events</h3>
+                    <p class="text-xs text-gray-500 mt-2 leading-6">Festivals, galas and memorable experiences.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section id="about" class="max-w-7xl mx-auto px-6 py-20">
+
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=900"
+                    class="w-full h-[420px] object-cover" alt="Event planner">
+            </div>
+
+            <div>
+                <p class="text-xs tracking-[3px] text-yellow-800">ABOUT VELORA</p>
+
+                <h2 class="text-4xl md:text-5xl font-bold mt-3 leading-tight">
+                    More Than Events.<br> We Create Experiences.
+                </h2>
+
+                <p class="text-sm text-gray-500 leading-8 mt-6">
+                    At Velora, we believe every event tells a story. Our passionate team brings creativity, precision,
+                    and a personal touch to every celebration, ensuring a seamless and unforgettable experience from
+                    start to finish.
+                </p>
+
+                <a href="#contact" class="inline-block bg-[#25221e] text-white px-7 py-4 mt-7 text-sm">
+                    Our Story →
+                </a>
+
+                <div class="grid grid-cols-2 gap-6 mt-10">
+
+                    <div>
+                        <h3 class="text-3xl font-bold">250+</h3>
+                        <p class="text-xs text-gray-500">Events Planned</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-bold">98%</h3>
+                        <p class="text-xs text-gray-500">Client Satisfaction</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-bold">15+</h3>
+                        <p class="text-xs text-gray-500">Years of Experience</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-bold">20+</h3>
+                        <p class="text-xs text-gray-500">Destinations Worldwide</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Featured Events -->
+    <section id="events" class="bg-[#171714] text-white py-20">
+
+        <div class="max-w-7xl mx-auto px-6">
+            <p class="text-xs tracking-[3px] text-yellow-400">FEATURED EVENTS</p>
+
+            <h2 class="text-4xl font-bold mt-2 mb-10">Real Events. Real Stories.</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+                <div class="relative group overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600"
+                        class="w-full h-64 object-cover group-hover:scale-110 transition duration-500"
+                        alt="Beach wedding">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black to-transparent flex flex-col justify-end p-5">
+                        <h3 class="text-xl">Beach Wedding</h3>
+                        <p class="text-xs text-gray-300">Bali, Indonesia</p>
+                    </div>
+                </div>
+
+                <div class="relative group overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=600"
+                        class="w-full h-64 object-cover group-hover:scale-110 transition duration-500"
+                        alt="Corporate gala">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black to-transparent flex flex-col justify-end p-5">
+                        <h3 class="text-xl">Corporate Gala</h3>
+                        <p class="text-xs text-gray-300">New York, USA</p>
+                    </div>
+                </div>
+
+                <div class="relative group overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600"
+                        class="w-full h-64 object-cover group-hover:scale-110 transition duration-500"
+                        alt="Birthday party">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black to-transparent flex flex-col justify-end p-5">
+                        <h3 class="text-xl">Luxury Birthday</h3>
+                        <p class="text-xs text-gray-300">Los Angeles, USA</p>
+                    </div>
+                </div>
+
+                <div class="relative group overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=600"
+                        class="w-full h-64 object-cover group-hover:scale-110 transition duration-500"
+                        alt="Garden party">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black to-transparent flex flex-col justify-end p-5">
+                        <h3 class="text-xl">Garden Party</h3>
+                        <p class="text-xs text-gray-300">Tuscany, Italy</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+
+
+    <!-- Testimonials -->
+    <section class="bg-white py-20">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <p class="text-xs tracking-[3px] text-yellow-800">TESTIMONIALS</p>
+            <h2 class="text-4xl font-bold mb-10">What Our Clients Say</h2>
+
+            <div class="grid md:grid-cols-3 gap-6">
+
+                <div class="p-7 bg-[#f8f5ef]">
+                    <p class="text-yellow-600">★★★★★</p>
+                    <p class="text-sm text-gray-600 leading-7 mt-4">"Velora made our wedding absolutely dreamy! Every
+                        detail was perfect and the team was a pleasure to work with."</p>
+                    <h3 class="font-bold mt-5">Jessica & Mark</h3>
+                    <p class="text-xs text-gray-500">Wedding Clients</p>
+                </div>
+
+                <div class="p-7 bg-[#f8f5ef]">
+                    <p class="text-yellow-600">★★★★★</p>
+                    <p class="text-sm text-gray-600 leading-7 mt-4">"Professional, creative, and incredibly organized.
+                        Our corporate event was a huge success!"</p>
+                    <h3 class="font-bold mt-5">Daniel Carter</h3>
+                    <p class="text-xs text-gray-500">Corporate Client</p>
+                </div>
+
+                <div class="p-7 bg-[#f8f5ef]">
+                    <p class="text-yellow-600">★★★★★</p>
+                    <p class="text-sm text-gray-600 leading-7 mt-4">"From concept to execution, everything was seamless.
+                        We couldn't have asked for a better team!"</p>
+                    <h3 class="font-bold mt-5">Priya Shah</h3>
+                    <p class="text-xs text-gray-500">Private Event Client</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Banner -->
+    <section id="contact" class="bg-[#171714] text-white py-16">
+
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-8">
+
+            <div>
+                <p class="text-xs tracking-[3px] text-yellow-400">LET'S PLAN YOUR</p>
+                <h2 class="text-4xl font-bold mt-2">Next Extraordinary Event</h2>
+                <p class="text-sm text-gray-300 mt-3">Share your ideas with us and we'll bring them to life.</p>
+            </div>
+
+            <form action="mailto:hello@veloraevents.com" method="post" enctype="text/plain"
+                class="flex flex-wrap gap-3 w-full md:w-auto">
+
+                <input type="text" name="Name" placeholder="Your Name" required
+                    class="p-4 text-sm text-black outline-none w-full sm:w-40">
+
+                <input type="email" name="Email" placeholder="Your Email" required
+                    class="p-4 text-sm text-black outline-none w-full sm:w-40">
+
+                <select name="Event Type" class="p-4 text-sm text-black outline-none w-full sm:w-40">
+                    <option>Event Type</option>
+                    <option>Wedding</option>
+                    <option>Birthday</option>
+                    <option>Corporate</option>
+                    <option>Other</option>
+                </select>
+
+                <button type="submit" class="bg-[#d8b56d] text-black px-6 py-4 text-sm font-semibold">
+                    Get a Free Consultation →
+                </button>
+
+            </form>
+        </div>
+    </section>
+    <!--FAQ section start -->
+    <section id="faq" class="bg-white py-16 px-5">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3x1 font-bold text-center mb-4">
+                Frequently Asked question
+            </h2>
+            <p class="text-center text-gray-500 mb-10">
+                Find answer to your question about velora
+            </p>
+            <div class="space-y-4">
+                <details class="border-b p-4">
+                    <summary class="text-lg font-semibold cursor-pointer">
+                        What services does velora provide?
+                    </summary>
+                    <p class="text-gray-600 mt-3">
+                        velora provides wedding, birthday and corporate event planning services.
+                    </p>
+                </details>
+                <details class="border-b p-4">
+                    <summary class="text-lg font-semibold cursor-pointer">
+                        How can I book an event with velora?
+                    </summary>
+                    <p class="text-gray-600 mt-3">
+                        You can contant us through our cantact form.
+                    </p>
+                </details>
+                <details class="border-b p-4">
+                    <summary class="text-lg font-semibold cursor-pointer">
+                        Which types of events do you organize?
+                    </summary>
+                    <p class="text-gray-600 mt-3">
+                        We organize Weddings, birthdays,corporate events and parties.
+                    </p>
+                </details>
+                <details class="border-b p-4">
+                    <summary class="text-lg font-semibold cursor-pointer">
+                        Can I customize my event decoration?
+                    </summary>
+                    <p class="text-gray-600 mt-3">
+                        Yes, you can choose your preferred decoration and theme.
+                    </p>
+                </details>
+
+                <details class="border-b p-4">
+                    <summary class="text-lg font-semibold cursor-pointer">
+                        How can I contact Velora?
+                    </summary>
+                    <p class="text-gray-600 mt-3">
+                        You can contact us through our website.
+                    </p>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#f8f5ef] py-14">
+
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+
+            <div>
+                <h2 class="text-2xl font-bold tracking-widest">♧ VELORA</h2>
+                <p class="text-[10px] tracking-[4px]">EVENT PLANNERS</p>
+                <p class="text-xs text-gray-500 leading-7 mt-5">
+                    Extraordinary Events.<br> Beautifully Planned.
+                </p>
+                <p class="mt-5 text-lg">◎ f 𝕏 ▶</p>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-5">Quick Links</h3>
+                <ul class="text-xs text-gray-500 space-y-3">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-5">Get In Touch</h3>
+                <ul class="text-xs text-gray-500 space-y-4">
+                    <li>📍 123 Celebration Lane, Jaipur, India</li>
+                    <li>☎ +1 (555) 123-4567</li>
+                    <li>✉ hello@veloraevents.com</li>
+                    <li>◷ Mon - Fri: 9 AM - 6 PM</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-5">Newsletter</h3>
+                <p class="text-xs text-gray-500 leading-6">
+                    Get event inspirations and planning tips.
+                </p>
+                <form action="#" class="flex mt-5">
+                    <input type="email" placeholder="Enter your email address"
+                        class="w-full p-3 text-xs outline-none border">
+                    <button type="submit" class="bg-[#25221e] text-white px-5">→</button>
+                </form>
+            </div>
+
+        </div>
+
+        <div
+            class="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-gray-300 flex flex-wrap justify-between gap-4 text-[10px] text-gray-500">
+            <p>© 2026 Velora Event Planners. All rights reserved.</p>
+            <p>Privacy Policy &nbsp; | &nbsp; Terms of Service &nbsp; | &nbsp; Sitemap</p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
